@@ -61,6 +61,136 @@
       日常操作围绕左侧导航最上方的 4 个主线页面闭环运转，其余分析、行情与模拟页面统一折叠在「更多工具」下按需使用，避免信息过载诱导冲动下单。
     </p>
 
+    <figure class="tv-figure">
+      <div class="tv-figure-head">
+        <strong>图 1 · TreadView 全局界面布局线框图</strong>
+        <span class="tv-figure-tag">界面线框 · 操作定位</span>
+      </div>
+      <div class="tv-wireframe-wrap">
+        <svg viewBox="0 0 880 350" role="img" aria-label="TreadView 全局界面布局线框图：左侧固定导航栏含4条主线和更多工具折叠区，顶部通栏含搜索框、实时数据绿灯和现在买吗快捷按钮，中间为当前页面主工作区">
+          <!-- Outer browser window -->
+          <rect x="8" y="8" width="864" height="334" rx="10" fill="#ffffff" stroke="#b9ccc2" stroke-width="1.5"/>
+          <!-- Window dots -->
+          <rect x="8" y="8" width="864" height="28" rx="10" fill="#edf4ef"/>
+          <rect x="8" y="24" width="864" height="12" fill="#edf4ef"/>
+          <line x1="8" y1="36" x2="872" y2="36" stroke="#c9d8d0" stroke-width="1"/>
+          <circle cx="26" cy="22" r="4.5" fill="#d79e96"/>
+          <circle cx="40" cy="22" r="4.5" fill="#dfc38c"/>
+          <circle cx="54" cy="22" r="4.5" fill="#9bc2af"/>
+          <rect x="74" y="13" width="230" height="18" rx="4" fill="#ffffff" stroke="#d1dfd8"/>
+          <text x="84" y="26" font-size="11" fill="#526b60">http://127.0.0.1:8765/now</text>
+
+          <!-- Left sidebar -->
+          <rect x="8" y="36" width="206" height="306" fill="#f4f8f6"/>
+          <line x1="214" y1="36" x2="214" y2="342" stroke="#c9d8d0" stroke-width="1"/>
+          <!-- Brand header -->
+          <rect x="20" y="48" width="24" height="24" rx="6" fill="#d07a1d"/>
+          <text x="32" y="65" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">盾</text>
+          <text x="52" y="59" font-size="12.5" font-weight="700" fill="#1e332c">我不是神</text>
+          <text x="52" y="73" font-size="10.5" fill="#5c7369">先问该不该买</text>
+
+          <!-- 4 mainline nav items -->
+          <text x="22" y="96" font-size="10.5" font-weight="600" fill="#5c7369">4 条日常主线（高频闭环）</text>
+          <rect x="18" y="103" width="184" height="30" rx="6" fill="#e4f1ea" stroke="#175c4c" stroke-width="1.2"/>
+          <circle cx="33" cy="118" r="8" fill="#175c4c"/>
+          <text x="33" y="122" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+          <text x="48" y="122" font-size="12.5" font-weight="700" fill="#175c4c">现在买吗</text>
+          <text x="192" y="122" font-size="10.5" text-anchor="end" fill="#175c4c">/now</text>
+
+          <rect x="18" y="139" width="184" height="28" rx="6" fill="#ffffff" stroke="#d1dfd8"/>
+          <circle cx="33" cy="153" r="8" fill="#5d8c77"/>
+          <text x="33" y="157" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+          <text x="48" y="157" font-size="12" fill="#1e332c">持仓观察</text>
+          <text x="192" y="157" font-size="10.5" text-anchor="end" fill="#637b71">/portfolio</text>
+
+          <rect x="18" y="173" width="184" height="28" rx="6" fill="#ffffff" stroke="#d1dfd8"/>
+          <circle cx="33" cy="187" r="8" fill="#5d8c77"/>
+          <text x="33" y="191" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+          <text x="48" y="191" font-size="12" fill="#1e332c">复盘</text>
+          <text x="192" y="191" font-size="10.5" text-anchor="end" fill="#637b71">/journal</text>
+
+          <rect x="18" y="207" width="184" height="28" rx="6" fill="#ffffff" stroke="#d1dfd8"/>
+          <circle cx="33" cy="221" r="8" fill="#5d8c77"/>
+          <text x="33" y="225" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+          <text x="48" y="225" font-size="12" fill="#1e332c">设置</text>
+          <text x="192" y="225" font-size="10.5" text-anchor="end" fill="#637b71">/settings</text>
+
+          <!-- Collapsible more tools -->
+          <line x1="20" y1="247" x2="202" y2="247" stroke="#d6e2dc" stroke-dasharray="4 3"/>
+          <rect x="18" y="256" width="184" height="72" rx="6" fill="#ffffff" stroke="#c9d8d0" stroke-dasharray="4 3"/>
+          <circle cx="33" cy="272" r="8" fill="#8b9f95"/>
+          <text x="33" y="276" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+          <text x="48" y="276" font-size="12" font-weight="600" fill="#3a5147">更多工具 ▾（默认收起）</text>
+          <text x="28" y="295" font-size="10.5" fill="#5c7369">• 研究与学习（/dashboard /history）</text>
+          <text x="28" y="310" font-size="10.5" fill="#5c7369">• 行情与发现（/stock /market）</text>
+          <text x="28" y="324" font-size="10.5" fill="#5c7369">• 模拟与实验（/tactical /arena）</text>
+
+          <!-- Top header bar -->
+          <rect x="214" y="36" width="658" height="46" fill="#ffffff"/>
+          <line x1="214" y1="82" x2="872" y2="82" stroke="#c9d8d0" stroke-width="1"/>
+          <text x="230" y="63" font-size="13" font-weight="700" fill="#1e332c">现在买吗</text>
+          <!-- Search input -->
+          <rect x="305" y="47" width="175" height="24" rx="5" fill="#f4f8f6" stroke="#c9d8d0"/>
+          <text x="316" y="63" font-size="11" fill="#637b71">全局搜索代码（如 NVDA）</text>
+          <!-- Market session + live status pill -->
+          <rect x="492" y="47" width="144" height="24" rx="12" fill="#e4f1ea" stroke="#175c4c"/>
+          <circle cx="505" cy="59" r="4" fill="#175c4c"/>
+          <text x="515" y="63" font-size="11" font-weight="600" fill="#175c4c">核心个股实时就绪</text>
+          <!-- Quick CTA -->
+          <rect x="646" y="47" width="96" height="24" rx="5" fill="#d07a1d"/>
+          <text x="694" y="63" font-size="11.5" font-weight="700" text-anchor="middle" fill="#ffffff">现在买吗</text>
+          <!-- Theme/lang -->
+          <rect x="752" y="47" width="106" height="24" rx="5" fill="#f4f8f6" stroke="#c9d8d0"/>
+          <text x="805" y="63" font-size="10.5" text-anchor="middle" fill="#526b60">深浅色 · 中/EN</text>
+
+          <!-- Main workspace area -->
+          <rect x="228" y="96" width="630" height="232" rx="8" fill="#f7faf8" stroke="#d5e2db" stroke-dasharray="5 4"/>
+          <text x="543" y="130" font-size="14" font-weight="700" text-anchor="middle" fill="#1e332c">中间主工作区（只渲染当前选中页面，低干扰聚焦）</text>
+          <text x="543" y="150" font-size="11.5" text-anchor="middle" fill="#526b60">日常闭环顺序：先点 ④设置 配好风控规则 → 买前只问 ①现在买吗 → ②持仓观察 / ③复盘 留痕闭环</text>
+
+          <!-- 4 flow cards inside workspace -->
+          <rect x="248" y="176" width="132" height="72" rx="7" fill="#ffffff" stroke="#5d8c77"/>
+          <text x="314" y="199" font-size="11.5" font-weight="700" text-anchor="middle" fill="#175c4c">④ /settings</text>
+          <text x="314" y="218" font-size="11" text-anchor="middle" fill="#435a50">设定 1% 风险与</text>
+          <text x="314" y="234" font-size="11" text-anchor="middle" fill="#435a50">连亏/回撤熔断</text>
+
+          <line x1="380" y1="212" x2="400" y2="212" stroke="#175c4c" stroke-width="1.5"/>
+          <polygon points="400,212 393,208 393,216" fill="#175c4c"/>
+
+          <rect x="404" y="176" width="138" height="72" rx="7" fill="#fff5e6" stroke="#c87e28" stroke-width="1.5"/>
+          <text x="473" y="199" font-size="11.5" font-weight="700" text-anchor="middle" fill="#9a560b">① /now（唯一门禁）</text>
+          <text x="473" y="218" font-size="11" text-anchor="middle" fill="#5e4320">输入代码拿结论、</text>
+          <text x="473" y="234" font-size="11" text-anchor="middle" fill="#5e4320">股数、止损与 2R</text>
+
+          <line x1="542" y1="212" x2="562" y2="212" stroke="#175c4c" stroke-width="1.5"/>
+          <polygon points="562,212 555,208 555,216" fill="#175c4c"/>
+
+          <rect x="566" y="176" width="128" height="72" rx="7" fill="#ffffff" stroke="#5d8c77"/>
+          <text x="630" y="199" font-size="11.5" font-weight="700" text-anchor="middle" fill="#175c4c">② /portfolio</text>
+          <text x="630" y="218" font-size="11" text-anchor="middle" fill="#435a50">真实自选与持仓</text>
+          <text x="630" y="234" font-size="11" text-anchor="middle" fill="#435a50">与模拟盘隔离</text>
+
+          <line x1="694" y1="212" x2="714" y2="212" stroke="#175c4c" stroke-width="1.5"/>
+          <polygon points="714,212 707,208 707,216" fill="#175c4c"/>
+
+          <rect x="718" y="176" width="124" height="72" rx="7" fill="#ffffff" stroke="#5d8c77"/>
+          <text x="780" y="199" font-size="11.5" font-weight="700" text-anchor="middle" fill="#175c4c">③ /journal</text>
+          <text x="780" y="218" font-size="11" text-anchor="middle" fill="#435a50">保存快照与平仓</text>
+          <text x="780" y="234" font-size="11" text-anchor="middle" fill="#435a50">回喂熔断状态</text>
+
+          <!-- Feedback arrow from journal back to now -->
+          <path d="M 780 248 L 780 286 L 473 286 L 473 254" fill="none" stroke="#b84032" stroke-width="1.3" stroke-dasharray="4 3"/>
+          <polygon points="473,250 469,257 477,257" fill="#b84032"/>
+          <rect x="540" y="274" width="180" height="22" rx="4" fill="#fdeceb" stroke="#e4b4ae"/>
+          <text x="630" y="289" font-size="10.5" font-weight="600" text-anchor="middle" fill="#a23125">平仓亏损超线 → 自动触发熔断</text>
+
+          <!-- Mobile note -->
+          <text x="248" y="315" font-size="10.5" fill="#5c7369">提示：点顶栏绿色状态灯可查看每个数据源健康明细；手机端左侧栏会自动折叠为底部快捷栏。</text>
+        </svg>
+      </div>
+      <figcaption>示意图采用线框抽象方式标明位置：平时只需要用左侧最上方 ①~④ 四个主线入口，顶栏状态灯为绿色即表示核心实时报价就绪。</figcaption>
+    </figure>
+
     <div class="tv-ui-walk">
       <p class="tv-ui-walk-title">界面整体长什么样（文字导视 · 从左到右、从上到下）</p>
       <ul>
@@ -151,6 +281,77 @@
       <div class="tv-step">
         <div class="tv-step-head"><span class="tv-step-badge">第 1 步</span><h3>配置个人风控档案（/settings）</h3></div>
         <p>打开设置页顶部的 <b>「个人风控规则档案」</b> 卡片，填入真实参数并点击「保存风控档案」（写入本地 SQLite <code class="tv-code-inline">desk_profiles</code> 表，刷新与重启不丢失）：</p>
+        <figure class="tv-figure">
+          <div class="tv-figure-head">
+            <strong>图 2-1 · 第 1 步：/settings「个人风控规则档案」卡片线框</strong>
+            <span class="tv-figure-tag">页面线框 · 按 ①→③ 操作</span>
+          </div>
+          <div class="tv-wireframe-wrap">
+            <svg viewBox="0 0 880 286" role="img" aria-label="/settings 个人风控规则档案线框图：顶部状态横幅、中间2行4列共8个参数输入框、底部自动风控摘要与橙色保存按钮">
+              <rect x="8" y="8" width="864" height="270" rx="10" fill="#ffffff" stroke="#c87e28" stroke-width="1.6"/>
+              <!-- Card header -->
+              <text x="26" y="34" font-size="14" font-weight="700" fill="#1e332c">个人风控规则档案</text>
+              <text x="150" y="34" font-size="11.5" fill="#5c7369">写入本地 SQLite desk_profiles，重启不丢失</text>
+              <rect x="756" y="18" width="96" height="24" rx="5" fill="#f4f8f6" stroke="#c3d4cc"/>
+              <text x="804" y="34" font-size="11" text-anchor="middle" fill="#354d44">刷新状态</text>
+
+              <!-- Status banner -->
+              <rect x="24" y="50" width="832" height="34" rx="6" fill="#e4f1ea" stroke="#5d8c77"/>
+              <circle cx="42" cy="67" r="9" fill="#175c4c"/>
+              <text x="42" y="71" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+              <text x="58" y="71" font-size="12" font-weight="700" fill="#175c4c">今日风控门禁正常（熔断触发时整条变红拦截）</text>
+              <text x="842" y="71" font-size="11.5" text-anchor="end" fill="#2c4e41">今日连亏 0/3 笔 · 日回撤 0.0%/2.5% · 已平仓 0 笔</text>
+
+              <!-- Row 1: 4 inputs -->
+              <circle cx="34" cy="103" r="9" fill="#175c4c"/>
+              <text x="34" y="107" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+              <text x="50" y="107" font-size="11.5" font-weight="600" fill="#3a5147">填写 2 行 × 4 列共 8 项核心参数：</text>
+
+              <rect x="24" y="116" width="198" height="44" rx="6" fill="#fbfcfb" stroke="#c9d8d0"/>
+              <text x="34" y="132" font-size="10.5" fill="#5c7369">账户总资金 ($)</text>
+              <text x="34" y="151" font-size="13" font-weight="700" fill="#1e332c">20000</text>
+
+              <rect x="234" y="116" width="198" height="44" rx="6" fill="#fbfcfb" stroke="#5d8c77" stroke-width="1.2"/>
+              <text x="244" y="132" font-size="10.5" fill="#175c4c">单笔最大风险 (%)</text>
+              <text x="244" y="151" font-size="13" font-weight="700" fill="#175c4c">1.0  (推荐 ≤1%)</text>
+
+              <rect x="444" y="116" width="198" height="44" rx="6" fill="#fbfcfb" stroke="#5d8c77" stroke-width="1.2"/>
+              <text x="454" y="132" font-size="10.5" fill="#175c4c">单票名义仓位上限 (%)</text>
+              <text x="454" y="151" font-size="13" font-weight="700" fill="#175c4c">20</text>
+
+              <rect x="654" y="116" width="202" height="44" rx="6" fill="#fbfcfb" stroke="#c9d8d0"/>
+              <text x="664" y="132" font-size="10.5" fill="#5c7369">默认止损幅度 (%)</text>
+              <text x="664" y="151" font-size="13" font-weight="700" fill="#1e332c">5</text>
+
+              <!-- Row 2: 4 inputs -->
+              <rect x="24" y="168" width="198" height="44" rx="6" fill="#fbfcfb" stroke="#c9d8d0"/>
+              <text x="34" y="184" font-size="10.5" fill="#5c7369">每股滑点缓冲 ($)</text>
+              <text x="34" y="203" font-size="13" font-weight="700" fill="#1e332c">0.05</text>
+
+              <rect x="234" y="168" width="198" height="44" rx="6" fill="#fdeceb" stroke="#dfa9a3"/>
+              <text x="244" y="184" font-size="10.5" fill="#a23125">连亏熔断笔数</text>
+              <text x="244" y="203" font-size="13" font-weight="700" fill="#a23125">3 笔触发 VETO</text>
+
+              <rect x="444" y="168" width="198" height="44" rx="6" fill="#fdeceb" stroke="#dfa9a3"/>
+              <text x="454" y="184" font-size="10.5" fill="#a23125">当日回撤熔断 (%)</text>
+              <text x="454" y="203" font-size="13" font-weight="700" fill="#a23125">2.5% 触发 VETO</text>
+
+              <rect x="654" y="168" width="202" height="44" rx="6" fill="#fbfcfb" stroke="#c9d8d0"/>
+              <text x="664" y="184" font-size="10.5" fill="#5c7369">默认交易周期</text>
+              <text x="664" y="203" font-size="13" font-weight="700" fill="#1e332c">波段 3–10 天 ▾</text>
+
+              <!-- Footer action bar -->
+              <line x1="24" y1="224" x2="856" y2="224" stroke="#e4ece8"/>
+              <text x="26" y="250" font-size="12" fill="#3a5147">实时自动折算：<tspan font-weight="700" fill="#175c4c">单笔最大亏损 $200</tspan> · <tspan font-weight="700" fill="#255c8a">单票名义上限 $4,000</tspan></text>
+
+              <rect x="680" y="232" width="176" height="32" rx="6" fill="#d07a1d"/>
+              <circle cx="698" cy="248" r="9" fill="#ffffff"/>
+              <text x="698" y="252" font-size="10.5" font-weight="700" text-anchor="middle" fill="#b3620d">3</text>
+              <text x="774" y="253" font-size="12.5" font-weight="700" text-anchor="middle" fill="#ffffff">保存风控档案</text>
+            </svg>
+          </div>
+          <figcaption>先确认顶部 ① 状态横幅为绿，再按实际账户修改 ② 8 项参数，最后点右下角橙色 ③「保存风控档案」立即同步给 /now 门禁。</figcaption>
+        </figure>
         <div class="tv-ui-walk">
           <p class="tv-ui-walk-title">页面长什么样 · 按钮在哪（/settings）</p>
           <ul>
@@ -164,6 +365,130 @@
 
       <div class="tv-step">
         <div class="tv-step-head"><span class="tv-step-badge">第 2 步</span><h3>买前只问 /now（decision/v3-risk-circuit 六项硬门禁）</h3></div>
+        <figure class="tv-figure">
+          <div class="tv-figure-head">
+            <strong>图 2-2 · 第 2–3 步：/now 买前决策门禁 5 区块布局线框</strong>
+            <span class="tv-figure-tag">页面线框 · 单列从上到下</span>
+          </div>
+          <div class="tv-wireframe-wrap">
+            <svg viewBox="0 0 880 510" role="img" aria-label="/now 买前决策页面线框图：从上往下依次是顶部风控条、查票输入卡与橙色主按钮、结论大卡（含试探股数止损与2R目标）、防冲动3问与6项门禁、底部4个行动按钮">
+              <rect x="8" y="8" width="864" height="494" rx="10" fill="#ffffff" stroke="#b9ccc2" stroke-width="1.5"/>
+
+              <!-- Block 1: Top Risk Bar -->
+              <rect x="24" y="22" width="832" height="36" rx="7" fill="#1e332c"/>
+              <circle cx="42" cy="40" r="9" fill="#d07a1d"/>
+              <text x="42" y="44" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+              <text x="58" y="44" font-size="11.5" fill="#e6f0ec">账户 $20,000 · 单票上限 20% ($4,000) · 今日连亏 0/3 · 日回撤 0.0%/2.5%</text>
+              <rect x="742" y="28" width="102" height="24" rx="4" fill="#324d43" stroke="#d07a1d"/>
+              <text x="793" y="44" font-size="11" font-weight="600" text-anchor="middle" fill="#ffd99e">改风控规则 →</text>
+
+              <!-- Block 2: Input Card -->
+              <rect x="24" y="68" width="832" height="122" rx="8" fill="#fbfcfb" stroke="#c9d8d0" stroke-width="1.2"/>
+              <circle cx="42" cy="86" r="9" fill="#175c4c"/>
+              <text x="42" y="90" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+              <text x="58" y="90" font-size="12" font-weight="700" fill="#1e332c">查票输入卡（输代码 + 自动带入档案参数）</text>
+
+              <!-- Ticker box + quick pills -->
+              <rect x="38" y="100" width="180" height="32" rx="6" fill="#ffffff" stroke="#175c4c" stroke-width="1.4"/>
+              <text x="50" y="121" font-size="14" font-weight="700" fill="#175c4c">NVDA</text>
+              <text x="206" y="120" font-size="10.5" text-anchor="end" fill="#637b71">股票代码</text>
+
+              <rect x="230" y="104" width="54" height="24" rx="12" fill="#e4f1ea" stroke="#5d8c77"/>
+              <text x="257" y="120" font-size="11" font-weight="600" text-anchor="middle" fill="#175c4c">NVDA</text>
+              <rect x="290" y="104" width="54" height="24" rx="12" fill="#ffffff" stroke="#c9d8d0"/>
+              <text x="317" y="120" font-size="11" text-anchor="middle" fill="#465e55">AAPL</text>
+              <rect x="350" y="104" width="54" height="24" rx="12" fill="#ffffff" stroke="#c9d8d0"/>
+              <text x="377" y="120" font-size="11" text-anchor="middle" fill="#465e55">TSLA</text>
+              <rect x="410" y="104" width="56" height="24" rx="12" fill="#ffffff" stroke="#c9d8d0"/>
+              <text x="438" y="120" font-size="11" text-anchor="middle" fill="#465e55">MSFT</text>
+              <rect x="472" y="104" width="50" height="24" rx="12" fill="#ffffff" stroke="#c9d8d0"/>
+              <text x="497" y="120" font-size="11" text-anchor="middle" fill="#465e55">AMD</text>
+              <text x="534" y="120" font-size="10.5" fill="#637b71">+ 你的持仓胶囊</text>
+
+              <!-- 3 parameter inputs + CTA -->
+              <rect x="38" y="142" width="160" height="36" rx="5" fill="#ffffff" stroke="#d1dfd8"/>
+              <text x="48" y="156" font-size="9.5" fill="#637b71">单笔最大亏损 ($)</text>
+              <text x="48" y="172" font-size="12" font-weight="700" fill="#1e332c">200</text>
+
+              <rect x="208" y="142" width="140" height="36" rx="5" fill="#ffffff" stroke="#d1dfd8"/>
+              <text x="218" y="156" font-size="9.5" fill="#637b71">止损幅度 (%)</text>
+              <text x="218" y="172" font-size="12" font-weight="700" fill="#1e332c">5%</text>
+
+              <rect x="358" y="142" width="166" height="36" rx="5" fill="#ffffff" stroke="#d1dfd8"/>
+              <text x="368" y="156" font-size="9.5" fill="#637b71">计划周期 / 已有仓位(可选)</text>
+              <text x="368" y="172" font-size="11.5" font-weight="600" fill="#1e332c">波段 3–10 天 ▾</text>
+
+              <rect x="536" y="142" width="306" height="36" rx="6" fill="#d07a1d"/>
+              <text x="689" y="165" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">点击主按钮：告诉我现在能不能买</text>
+
+              <!-- Block 3: Verdict Card -->
+              <rect x="24" y="200" width="832" height="122" rx="8" fill="#edf6f1" stroke="#175c4c" stroke-width="1.5"/>
+              <circle cx="42" cy="220" r="9" fill="#175c4c"/>
+              <text x="42" y="224" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+              <text x="58" y="224" font-size="13" font-weight="700" fill="#175c4c">结论大卡（绿=小仓试探 BUY · 黄=继续看 WAIT · 红=不要买 NO_GO）</text>
+
+              <rect x="646" y="209" width="196" height="24" rx="5" fill="#fdeceb" stroke="#dfa9a3"/>
+              <text x="744" y="225" font-size="10.5" font-weight="600" text-anchor="middle" fill="#a23125">触发连亏/回撤 → 顶部弹红牌 VETO</text>
+
+              <!-- 4 metric tiles -->
+              <rect x="38" y="242" width="192" height="64" rx="6" fill="#ffffff" stroke="#b9d6c8"/>
+              <text x="50" y="261" font-size="10.5" fill="#5c7369">最大试探股数（自动取小）</text>
+              <text x="50" y="286" font-size="16" font-weight="700" fill="#1e332c">21 股</text>
+              <text x="108" y="286" font-size="10.5" fill="#5c7369">按风险与上限</text>
+
+              <rect x="242" y="242" width="192" height="64" rx="6" fill="#fdeceb" stroke="#e4b4ae"/>
+              <text x="254" y="261" font-size="10.5" fill="#a23125">参考止损价（写进快照）</text>
+              <text x="254" y="286" font-size="16" font-weight="700" fill="#a23125">$176.22</text>
+              <text x="336" y="286" font-size="10.5" fill="#a23125">错即离场</text>
+
+              <rect x="446" y="242" width="192" height="64" rx="6" fill="#e4f1ea" stroke="#7fb09a"/>
+              <text x="458" y="261" font-size="10.5" fill="#175c4c">2R 目标参考（写进快照）</text>
+              <text x="458" y="286" font-size="16" font-weight="700" fill="#175c4c">$204.05</text>
+              <text x="542" y="286" font-size="10.5" fill="#175c4c">盈亏比 2:1</text>
+
+              <rect x="650" y="242" width="192" height="64" rx="6" fill="#e8f1fa" stroke="#a6c6e3"/>
+              <text x="662" y="261" font-size="10.5" fill="#255c8a">单票名义上限（20%）</text>
+              <text x="662" y="286" font-size="16" font-weight="700" fill="#255c8a">$4,000</text>
+              <text x="734" y="286" font-size="10.5" fill="#255c8a">绝不重仓赌</text>
+
+              <!-- Block 4: 3-question anti-FOMO + 6 gates side by side -->
+              <rect x="24" y="332" width="406" height="104" rx="8" fill="#fbfcfb" stroke="#c9d8d0"/>
+              <circle cx="42" cy="350" r="9" fill="#175c4c"/>
+              <text x="42" y="354" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+              <text x="58" y="354" font-size="12" font-weight="700" fill="#1e332c">防冲动 3 问自检（右上角 0/3 → 3/3）</text>
+              <text x="42" y="378" font-size="11" fill="#354d44">☑ 1. 已写清错在哪里离场（止损位，绝不扛单）</text>
+              <text x="42" y="399" font-size="11" fill="#354d44">☑ 2. 最大亏损在预算内，不影响心态与生活</text>
+              <text x="42" y="420" font-size="11" fill="#354d44">☑ 3. 不是因大涨怕踏空（FOMO）临时追买</text>
+
+              <rect x="444" y="332" width="412" height="104" rx="8" fill="#fbfcfb" stroke="#c9d8d0"/>
+              <text x="460" y="354" font-size="12" font-weight="700" fill="#1e332c">6 项确定性硬门禁（每条标 绿✓ / 红✗）</text>
+              <text x="460" y="378" font-size="11" fill="#175c4c">✓ 连亏熔断未触发</text>
+              <text x="652" y="378" font-size="11" fill="#175c4c">✓ 日回撤熔断未触发</text>
+              <text x="460" y="399" font-size="11" fill="#175c4c">✓ 实时行情通道有效</text>
+              <text x="652" y="399" font-size="11" fill="#175c4c">✓ 当日波动 ≤ 12%</text>
+              <text x="460" y="420" font-size="11" fill="#9a560b">• 盘前/休市限 WAIT</text>
+              <text x="652" y="420" font-size="11" fill="#175c4c">✓ 风险与单票上限已算清</text>
+
+              <!-- Block 5: Bottom Action Bar -->
+              <rect x="24" y="446" width="832" height="44" rx="8" fill="#f4f8f6" stroke="#c9d8d0"/>
+              <circle cx="42" cy="468" r="9" fill="#d07a1d"/>
+              <text x="42" y="472" font-size="10.5" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+
+              <rect x="62" y="454" width="130" height="28" rx="5" fill="#ffffff" stroke="#c3d4cc"/>
+              <text x="127" y="472" font-size="11.5" text-anchor="middle" fill="#354d44">去持仓观察</text>
+
+              <rect x="204" y="454" width="268" height="28" rx="5" fill="#fff3df" stroke="#c87e28" stroke-width="1.4"/>
+              <text x="338" y="472" font-size="11.5" font-weight="700" text-anchor="middle" fill="#8a4f0c">一键带入复盘（保存判断快照 → /journal）</text>
+
+              <rect x="484" y="454" width="176" height="28" rx="5" fill="#e4f1ea" stroke="#175c4c"/>
+              <text x="572" y="472" font-size="11.5" font-weight="700" text-anchor="middle" fill="#175c4c">仅存本地快照 (SQLite)</text>
+
+              <rect x="672" y="454" width="168" height="28" rx="5" fill="#ffffff" stroke="#c3d4cc"/>
+              <text x="756" y="472" font-size="11.5" text-anchor="middle" fill="#354d44">系统使用指南</text>
+            </svg>
+          </div>
+          <figcaption>日常买前只看这一页：按 ①核对额度 → ②输代码点橙色主按钮 → ③读红绿结论与止损/2R → ④勾完防冲动 3 问 → ⑤点底部按钮留痕。</figcaption>
+        </figure>
         <div class="tv-ui-walk">
           <p class="tv-ui-walk-title">页面长什么样 · 按钮在哪（/now，单列居中排布，从上往下依次是 5 块）</p>
           <ul>
@@ -205,6 +530,90 @@
 
       <div class="tv-step">
         <div class="tv-step-head"><span class="tv-step-badge">第 5 步</span><h3>成交平仓后回 /journal 闭环</h3></div>
+        <figure class="tv-figure">
+          <div class="tv-figure-head">
+            <strong>图 2-3 · 第 4–5 步：/portfolio 持仓台账与 /journal 复盘熔断闭环线框</strong>
+            <span class="tv-figure-tag">双页联动 · 物理隔离与回喂</span>
+          </div>
+          <div class="tv-wireframe-wrap">
+            <svg viewBox="0 0 880 316" role="img" aria-label="/portfolio 持仓观察与 /journal 交易复盘双页线框图：左侧展示自选观察、真实持仓与底部折叠模拟盘隔离；右侧展示胜率统计栏、交易录入表单、历史列表与触发熔断回流">
+              <!-- Left card: /portfolio -->
+              <rect x="8" y="10" width="384" height="296" rx="10" fill="#ffffff" stroke="#b9ccc2" stroke-width="1.5"/>
+              <rect x="8" y="10" width="384" height="36" rx="10" fill="#edf4ef"/>
+              <rect x="8" y="34" width="384" height="12" fill="#edf4ef"/>
+              <line x1="8" y1="46" x2="392" y2="46" stroke="#c9d8d0"/>
+              <text x="24" y="33" font-size="13" font-weight="700" fill="#175c4c">持仓观察（/portfolio）</text>
+              <text x="378" y="33" font-size="11" text-anchor="end" fill="#526b60">真实与模拟物理隔离</text>
+
+              <!-- Tabs -->
+              <rect x="22" y="58" width="112" height="26" rx="5" fill="#175c4c"/>
+              <text x="78" y="75" font-size="11.5" font-weight="600" text-anchor="middle" fill="#ffffff">自选观察清单</text>
+              <rect x="142" y="58" width="112" height="26" rx="5" fill="#f4f8f6" stroke="#c9d8d0"/>
+              <text x="198" y="75" font-size="11.5" text-anchor="middle" fill="#354d44">真实持仓台账</text>
+
+              <!-- Watchlist & positions mock rows -->
+              <rect x="22" y="94" width="356" height="44" rx="6" fill="#fbfcfb" stroke="#d5e2db"/>
+              <text x="34" y="113" font-size="12" font-weight="700" fill="#1e332c">NVDA</text>
+              <text x="86" y="113" font-size="11" fill="#5c7369">观察中 · 价格提醒 $178</text>
+              <text x="34" y="130" font-size="10.5" fill="#175c4c">点右侧 → 直接带入 /now 查门禁</text>
+
+              <rect x="22" y="146" width="356" height="58" rx="6" fill="#fbfcfb" stroke="#d5e2db"/>
+              <text x="34" y="165" font-size="12" font-weight="700" fill="#1e332c">真实持仓记录区（手填）</text>
+              <text x="34" y="184" font-size="11" fill="#465e55">代码 / 股数 / 成本价 / 预设止损位</text>
+              <text x="34" y="198" font-size="10.5" fill="#637b71">自动同步给 /now 快捷代码胶囊</text>
+
+              <!-- Isolated Paper section -->
+              <rect x="22" y="218" width="356" height="72" rx="6" fill="#f7f9f8" stroke="#c9d8d0" stroke-dasharray="5 3"/>
+              <text x="34" y="239" font-size="11.5" font-weight="700" fill="#526b60">▾ Paper 模拟账户（页面最底 · 默认收起）</text>
+              <text x="34" y="258" font-size="10.5" fill="#637b71">• 与上方个人真实台账物理隔离，互不混淆</text>
+              <text x="34" y="276" font-size="10.5" fill="#637b71">• 用于练手模拟单，不干扰真实风控额度</text>
+
+              <!-- Arrow between portfolio & journal -->
+              <line x1="396" y1="154" x2="432" y2="154" stroke="#175c4c" stroke-width="1.6"/>
+              <polygon points="434,154 426,149 426,159" fill="#175c4c"/>
+              <text x="414" y="142" font-size="10" font-weight="600" text-anchor="middle" fill="#175c4c">成交</text>
+              <text x="414" y="170" font-size="10" font-weight="600" text-anchor="middle" fill="#175c4c">记账</text>
+
+              <!-- Right card: /journal -->
+              <rect x="438" y="10" width="434" height="296" rx="10" fill="#ffffff" stroke="#b9ccc2" stroke-width="1.5"/>
+              <rect x="438" y="10" width="434" height="36" rx="10" fill="#edf4ef"/>
+              <rect x="438" y="34" width="434" height="12" fill="#edf4ef"/>
+              <line x1="438" y1="46" x2="872" y2="46" stroke="#c9d8d0"/>
+              <text x="454" y="33" font-size="13" font-weight="700" fill="#175c4c">交易复盘与快照库（/journal）</text>
+              <text x="858" y="33" font-size="11" text-anchor="end" fill="#526b60">驱动熔断引擎</text>
+
+              <!-- Top stats bar -->
+              <rect x="452" y="56" width="406" height="38" rx="6" fill="#f4f8f6" stroke="#d5e2db"/>
+              <circle cx="468" cy="75" r="8" fill="#175c4c"/>
+              <text x="468" y="79" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+              <text x="484" y="79" font-size="11.5" font-weight="600" fill="#1e332c">已平仓笔数 · 胜率 · 累计盈亏</text>
+              <text x="846" y="79" font-size="10.5" text-anchor="end" fill="#175c4c">自动排除「计划」不污染胜率</text>
+
+              <!-- Trade entry form -->
+              <rect x="452" y="102" width="406" height="72" rx="6" fill="#fbfcfb" stroke="#c9d8d0"/>
+              <circle cx="468" cy="120" r="8" fill="#175c4c"/>
+              <text x="468" y="124" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+              <text x="484" y="124" font-size="11.5" font-weight="700" fill="#1e332c">交易录入表单（支持从 /now 一键预填）</text>
+              <text x="464" y="144" font-size="10.5" fill="#465e55">代码 · 方向 · 入场价 · 出场价(留空=计划) · 股数 · 复盘笔记</text>
+              <rect x="752" y="144" width="96" height="24" rx="5" fill="#d07a1d"/>
+              <text x="800" y="160" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">记录交易</text>
+
+              <!-- History list -->
+              <rect x="452" y="182" width="406" height="112" rx="6" fill="#ffffff" stroke="#d5e2db"/>
+              <circle cx="468" cy="200" r="8" fill="#175c4c"/>
+              <text x="468" y="204" font-size="10" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+              <text x="484" y="204" font-size="11.5" font-weight="700" fill="#1e332c">历史列表（区分计划快照 vs 真实平仓）</text>
+
+              <rect x="464" y="214" width="382" height="26" rx="4" fill="#fff5e6" stroke="#e4c694"/>
+              <text x="474" y="231" font-size="10.5" font-weight="600" fill="#8a4f0c">[计划/未平仓] NVDA · 止损 $176.22 · 2R $204.05（仅留痕）</text>
+
+              <rect x="464" y="246" width="382" height="38" rx="4" fill="#fdeceb" stroke="#e4b4ae"/>
+              <text x="474" y="262" font-size="10.5" font-weight="700" fill="#a23125">[真实平仓] 当日实现亏损 → 实时喂给 ComputeCircuitState</text>
+              <text x="474" y="278" font-size="10" fill="#a23125">连亏 ≥3 笔 或 日回撤 ≥2.5% → 立刻在 /now 亮红牌 VETO 禁买</text>
+            </svg>
+          </div>
+          <figcaption>自选与真实持仓在 /portfolio 维护，平仓盈亏回到 /journal 落库；「计划/未平仓」只作留痕，真实平仓亏损会立刻触发风控熔断保护。</figcaption>
+        </figure>
         <div class="tv-ui-walk">
           <p class="tv-ui-walk-title">页面长什么样 · 按钮在哪（/journal）</p>
           <ul>
@@ -222,6 +631,87 @@
     <span class="tv-section-num">03 / 证据优先研究</span>
     <h2>三、历史研究卷宗使用方式（/dashboard → /history）</h2>
     <p class="tv-lead">想对一只标的做基本面与历史时点（Point-in-Time）研究时，用证据卷宗替代拍脑袋听消息。</p>
+    <figure class="tv-figure">
+      <div class="tv-figure-head">
+        <strong>图 3 · 第 3 章：/dashboard 证据生成 → /history 卷宗审计双页线框</strong>
+        <span class="tv-figure-tag">研究线框 · 零 LLM 成本</span>
+      </div>
+      <div class="tv-wireframe-wrap">
+        <svg viewBox="0 0 880 286" role="img" aria-label="/dashboard 研究驾驶舱生成仅证据研究包并流向 /history 历史研究卷宗审计库的界面线框图">
+          <!-- Left: /dashboard -->
+          <rect x="8" y="10" width="406" height="266" rx="10" fill="#ffffff" stroke="#b9ccc2" stroke-width="1.5"/>
+          <rect x="8" y="10" width="406" height="34" rx="10" fill="#edf4ef"/>
+          <rect x="8" y="32" width="406" height="12" fill="#edf4ef"/>
+          <line x1="8" y1="44" x2="414" y2="44" stroke="#c9d8d0"/>
+          <text x="24" y="32" font-size="12.5" font-weight="700" fill="#175c4c">① 研究驾驶舱（更多工具 → /dashboard）</text>
+
+          <!-- Input bar -->
+          <rect x="22" y="56" width="114" height="34" rx="6" fill="#fbfcfb" stroke="#c9d8d0"/>
+          <text x="32" y="70" font-size="9.5" fill="#637b71">标的代码</text>
+          <text x="32" y="84" font-size="12" font-weight="700" fill="#1e332c">NVDA</text>
+
+          <rect x="144" y="56" width="120" height="34" rx="6" fill="#fbfcfb" stroke="#c9d8d0"/>
+          <text x="154" y="70" font-size="9.5" fill="#637b71">研究交易日</text>
+          <text x="154" y="84" font-size="11.5" font-weight="600" fill="#1e332c">2026-12-08</text>
+
+          <rect x="272" y="56" width="128" height="34" rx="6" fill="#175c4c"/>
+          <text x="336" y="77" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff">生成仅证据研究包</text>
+
+          <!-- Output evidence cards -->
+          <rect x="22" y="102" width="378" height="158" rx="7" fill="#f7faf8" stroke="#d5e2db"/>
+          <text x="36" y="123" font-size="11.5" font-weight="700" fill="#1e332c">自动固化的客观证据（Point-in-Time 防未来函数）</text>
+
+          <rect x="34" y="134" width="172" height="52" rx="5" fill="#ffffff" stroke="#c9d8d0"/>
+          <text x="44" y="153" font-size="11" font-weight="700" fill="#175c4c">Nasdaq 历史行情</text>
+          <text x="44" y="171" font-size="10.5" fill="#526b60">指定交易日收盘 + ≥21日OHLCV</text>
+
+          <rect x="216" y="134" width="172" height="52" rx="5" fill="#ffffff" stroke="#c9d8d0"/>
+          <text x="226" y="153" font-size="11" font-weight="700" fill="#175c4c">SEC EDGAR 财报</text>
+          <text x="226" y="171" font-size="10.5" fill="#526b60">当时已披露财报期数与原链接</text>
+
+          <rect x="34" y="196" width="354" height="52" rx="5" fill="#fff5e6" stroke="#e4c694"/>
+          <text x="44" y="216" font-size="11" font-weight="700" fill="#8a4f0c">可选扩展：/lab 多智能体实验室（需配 LLM Key）</text>
+          <text x="44" y="234" font-size="10.5" fill="#6b4a18">只提供正反观点参考；最终买卖裁决仍必须回到 /now 过门禁</text>
+
+          <!-- Arrow -->
+          <line x1="418" y1="143" x2="458" y2="143" stroke="#175c4c" stroke-width="1.8"/>
+          <polygon points="462,143 453,138 453,148" fill="#175c4c"/>
+          <text x="438" y="131" font-size="10" font-weight="700" text-anchor="middle" fill="#175c4c">归档</text>
+
+          <!-- Right: /history -->
+          <rect x="466" y="10" width="406" height="266" rx="10" fill="#ffffff" stroke="#b9ccc2" stroke-width="1.5"/>
+          <rect x="466" y="10" width="406" height="34" rx="10" fill="#edf4ef"/>
+          <rect x="466" y="32" width="406" height="12" fill="#edf4ef"/>
+          <line x1="466" y1="44" x2="872" y2="44" stroke="#c9d8d0"/>
+          <text x="482" y="32" font-size="12.5" font-weight="700" fill="#175c4c">② 历史研究卷宗审计库（/history）</text>
+
+          <!-- Filter tabs -->
+          <rect x="480" y="56" width="118" height="26" rx="13" fill="#175c4c"/>
+          <text x="539" y="73" font-size="11" font-weight="600" text-anchor="middle" fill="#ffffff">仅证据研究包</text>
+          <rect x="606" y="56" width="118" height="26" rx="13" fill="#f4f8f6" stroke="#c9d8d0"/>
+          <text x="665" y="73" font-size="11" text-anchor="middle" fill="#465e55">多智能体运行</text>
+          <rect x="732" y="56" width="124" height="26" rx="13" fill="#fdeceb" stroke="#e4b4ae"/>
+          <text x="794" y="73" font-size="11" text-anchor="middle" fill="#a23125">不可用记录</text>
+
+          <!-- Dossier rows -->
+          <rect x="480" y="94" width="376" height="58" rx="6" fill="#fbfcfb" stroke="#5d8c77" stroke-width="1.2"/>
+          <text x="494" y="115" font-size="12" font-weight="700" fill="#1e332c">NVDA · 2026-12-08 仅证据卷宗</text>
+          <rect x="772" y="101" width="72" height="20" rx="4" fill="#e4f1ea" stroke="#175c4c"/>
+          <text x="808" y="115" font-size="10.5" font-weight="700" text-anchor="middle" fill="#175c4c">可发布 ✓</text>
+          <text x="494" y="138" font-size="10.5" fill="#465e55">structure_status: complete · source_status: verified · 点开逐项核对</text>
+
+          <rect x="480" y="162" width="376" height="48" rx="6" fill="#ffffff" stroke="#d5e2db"/>
+          <text x="494" y="182" font-size="11.5" font-weight="600" fill="#1e332c">MSFT · 2026-12-05 仅证据卷宗</text>
+          <rect x="772" y="169" width="72" height="20" rx="4" fill="#e4f1ea" stroke="#5d8c77"/>
+          <text x="808" y="183" font-size="10.5" font-weight="600" text-anchor="middle" fill="#175c4c">可发布 ✓</text>
+          <text x="494" y="201" font-size="10.5" fill="#5c7369">含 SEC 财报原文与行情时点快照，便于事后复盘</text>
+
+          <rect x="480" y="220" width="376" height="42" rx="6" fill="#f7faf8" stroke="#d5e2db" stroke-dasharray="4 3"/>
+          <text x="494" y="245" font-size="11" fill="#526b60">核对原则：只采纳带「可发布 (publishable)」绿标的完整证据包</text>
+        </svg>
+      </div>
+      <figcaption>左页输入标的和日期一键固化零成本客观证据，右页按状态筛选并核验「可发布」标志，避免盘后回忆偏差或消息面误导。</figcaption>
+    </figure>
     <div class="tv-step">
       <div class="tv-ui-walk">
         <p class="tv-ui-walk-title">页面长什么样 · 按钮在哪（/dashboard 与 /history）</p>
@@ -244,6 +734,60 @@
     <span class="tv-section-num">04 / 数据边界与透明度</span>
     <h2>四、数据源与新鲜度机制说明</h2>
     <p class="tv-lead">TreadView 坚持「透明标源 + 过期不装新鲜」：每个接口通过响应头 <code class="tv-code-inline">X-Data-Source</code>、<code class="tv-code-inline">X-Data-Time</code>、<code class="tv-code-inline">X-Data-Stale</code> 诚实报告数据状态。</p>
+    <figure class="tv-figure">
+      <div class="tv-figure-head">
+        <strong>图 4 · 第 4 章：三层数据源优先级与顶栏红绿灯判断示意图</strong>
+        <span class="tv-figure-tag">数据边界 · 过期不装新鲜</span>
+      </div>
+      <div class="tv-wireframe-wrap">
+        <svg viewBox="0 0 880 286" role="img" aria-label="TreadView 三层数据源优先级示意图：第一梯队实时报价与SQLite点亮绿灯放行/now，第二梯队财报新闻宏观优雅降级，第三梯队外围历史快照诚实标黄禁止作为买前依据">
+          <rect x="8" y="8" width="864" height="270" rx="10" fill="#ffffff" stroke="#b9ccc2" stroke-width="1.5"/>
+
+          <!-- Header bar indicator -->
+          <rect x="24" y="20" width="832" height="32" rx="6" fill="#edf4ef" stroke="#c9d8d0"/>
+          <text x="38" y="40" font-size="11.5" font-weight="700" fill="#175c4c">全站统一响应头契约：X-Data-Source（来源） · X-Data-Time（时间戳） · X-Data-Stale（是否过期）</text>
+          <text x="844" y="40" font-size="11" text-anchor="end" fill="#526b60">点顶栏状态灯看明细</text>
+
+          <!-- Tier 1 -->
+          <rect x="24" y="64" width="540" height="62" rx="7" fill="#e8f3ed" stroke="#175c4c" stroke-width="1.4"/>
+          <text x="38" y="86" font-size="12.5" font-weight="700" fill="#175c4c">第一梯队 · 核心实时个股 + 本地 SQLite（主线最高优先级）</text>
+          <text x="38" y="108" font-size="11" fill="#2c4e41">/api/quote · /api/decision/now（Nasdaq 秒级） + /api/desk/* · /api/trades（本地秒回）</text>
+
+          <line x1="566" y1="95" x2="606" y2="95" stroke="#175c4c" stroke-width="1.8"/>
+          <polygon points="610,95 601,90 601,100" fill="#175c4c"/>
+
+          <rect x="614" y="68" width="242" height="54" rx="7" fill="#175c4c"/>
+          <circle cx="634" cy="95" r="5" fill="#9bf0c0"/>
+          <text x="646" y="91" font-size="12" font-weight="700" fill="#ffffff">顶栏亮绿：核心个股实时就绪</text>
+          <text x="646" y="109" font-size="10.5" fill="#cde8db">允许 /now 门禁放行计算</text>
+
+          <!-- Tier 2 -->
+          <rect x="24" y="136" width="540" height="60" rx="7" fill="#f7faf8" stroke="#5d8c77"/>
+          <text x="38" y="158" font-size="12" font-weight="700" fill="#1e332c">第二梯队 · 财报 / 新闻 / ETF / 实时派生异动 / 宏观</text>
+          <text x="38" y="180" font-size="11" fill="#465e55">SEC EDGAR · Yahoo RSS · 异动静态过期时自动切实时派生（零 503） · 宏观 24h 窗口</text>
+
+          <line x1="566" y1="166" x2="606" y2="166" stroke="#5d8c77" stroke-width="1.5"/>
+          <polygon points="610,166 601,161 601,171" fill="#5d8c77"/>
+
+          <rect x="614" y="140" width="242" height="52" rx="7" fill="#edf4ef" stroke="#5d8c77"/>
+          <text x="628" y="162" font-size="11.5" font-weight="700" fill="#175c4c">权威新鲜 / 优雅降级</text>
+          <text x="628" y="180" font-size="10.5" fill="#465e55">提供研究与盘面辅助，不误报红黄</text>
+
+          <!-- Tier 3 -->
+          <rect x="24" y="206" width="540" height="60" rx="7" fill="#fcf4e7" stroke="#c87e28" stroke-dasharray="4 3"/>
+          <text x="38" y="228" font-size="12" font-weight="700" fill="#8a4f0c">第三梯队 · 外围批量历史快照（折叠在「更多工具」内）</text>
+          <text x="38" y="250" font-size="11" fill="#6b4a18">/api/market · /api/a-market · /api/reports · /api/flash · /api/whales/* · /api/arena</text>
+
+          <line x1="566" y1="236" x2="606" y2="236" stroke="#b84032" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <polygon points="610,236 601,231 601,241" fill="#b84032"/>
+
+          <rect x="614" y="210" width="242" height="52" rx="7" fill="#fdeceb" stroke="#dfa9a3"/>
+          <text x="628" y="232" font-size="11.5" font-weight="700" fill="#a23125">诚实标黄：过期归档参考</text>
+          <text x="628" y="250" font-size="10.5" fill="#a23125">严禁作为买前交易下单依据</text>
+        </svg>
+      </div>
+      <figcaption>核心买前决策只依赖第一梯队的实时个股报价与本地数据库；外围旧快照即便可见也会明确标出过期状态，绝不混淆视听。</figcaption>
+    </figure>
     <div class="tv-table-wrap">
       <table class="tv-table">
         <thead>
@@ -296,6 +840,72 @@
     <h2>五、本地启动与日常运维方式</h2>
     <p class="tv-lead">环境要求：<b>Go 1.22+</b>、<b>Node.js 20+</b> 与 npm。无需任何 LLM API Key 即可跑通全部 4 条主线与硬风控门禁；需要 AI 问答或实验讨论时，再在 <code class="tv-code-inline">.env</code> 中选配 <code class="tv-code-inline">DEEPSEEK_API_KEY</code> 或 <code class="tv-code-inline">GEMINI_API_KEY</code>。</p>
 
+    <figure class="tv-figure">
+      <div class="tv-figure-head">
+        <strong>图 5 · 第 5 章：本地前后端一体启动与 3 项自检流程图</strong>
+        <span class="tv-figure-tag">运维流程 · 4 步跑通</span>
+      </div>
+      <div class="tv-wireframe-wrap">
+        <svg viewBox="0 0 880 226" role="img" aria-label="TreadView 本地构建、启动服务、健康自检与浏览器访问四步流程图">
+          <rect x="8" y="8" width="864" height="210" rx="10" fill="#ffffff" stroke="#b9ccc2" stroke-width="1.5"/>
+
+          <!-- Step 1 -->
+          <rect x="24" y="26" width="186" height="126" rx="8" fill="#f7faf8" stroke="#5d8c77" stroke-width="1.3"/>
+          <circle cx="44" cy="48" r="11" fill="#175c4c"/>
+          <text x="44" y="52" font-size="11.5" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+          <text x="62" y="52" font-size="12.5" font-weight="700" fill="#175c4c">构建前端产物</text>
+          <text x="36" y="78" font-size="11" fill="#354d44">目录：app/frontend</text>
+          <rect x="34" y="88" width="164" height="22" rx="4" fill="#edf4ef"/>
+          <text x="42" y="103" font-size="10.5" font-family="ui-monospace,monospace" fill="#134a3c">npm install &amp;&amp; build</text>
+          <text x="36" y="132" font-size="10.5" fill="#5c7369">输出到 frontend/dist</text>
+
+          <line x1="210" y1="89" x2="236" y2="89" stroke="#175c4c" stroke-width="1.8"/>
+          <polygon points="240,89 231,84 231,94" fill="#175c4c"/>
+
+          <!-- Step 2 -->
+          <rect x="244" y="26" width="194" height="126" rx="8" fill="#f7faf8" stroke="#5d8c77" stroke-width="1.3"/>
+          <circle cx="264" cy="48" r="11" fill="#175c4c"/>
+          <text x="264" y="52" font-size="11.5" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+          <text x="282" y="52" font-size="12.5" font-weight="700" fill="#175c4c">启动 Go 后端</text>
+          <text x="256" y="78" font-size="11" fill="#354d44">目录：app/backend</text>
+          <rect x="254" y="88" width="174" height="22" rx="4" fill="#edf4ef"/>
+          <text x="260" y="103" font-size="10" font-family="ui-monospace,monospace" fill="#134a3c">LOCAL_FRONTEND=true</text>
+          <text x="256" y="132" font-size="10.5" fill="#5c7369">一体监听 127.0.0.1:8765</text>
+
+          <line x1="438" y1="89" x2="464" y2="89" stroke="#175c4c" stroke-width="1.8"/>
+          <polygon points="468,89 459,84 459,94" fill="#175c4c"/>
+
+          <!-- Step 3 -->
+          <rect x="472" y="26" width="194" height="126" rx="8" fill="#f7faf8" stroke="#5d8c77" stroke-width="1.3"/>
+          <circle cx="492" cy="48" r="11" fill="#175c4c"/>
+          <text x="492" y="52" font-size="11.5" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+          <text x="510" y="52" font-size="12.5" font-weight="700" fill="#175c4c">curl 三项自检</text>
+          <text x="484" y="76" font-size="10.5" font-family="ui-monospace,monospace" fill="#354d44">• /api/health</text>
+          <text x="484" y="96" font-size="10.5" font-family="ui-monospace,monospace" fill="#354d44">• /api/desk/profile</text>
+          <text x="484" y="116" font-size="10.5" font-family="ui-monospace,monospace" fill="#354d44">• /api/decision/now</text>
+          <text x="484" y="138" font-size="10.5" fill="#175c4c">均返 200 且数据新鲜</text>
+
+          <line x1="666" y1="89" x2="692" y2="89" stroke="#d07a1d" stroke-width="1.8"/>
+          <polygon points="696,89 687,84 687,94" fill="#d07a1d"/>
+
+          <!-- Step 4 -->
+          <rect x="700" y="26" width="156" height="126" rx="8" fill="#fff5e6" stroke="#c87e28" stroke-width="1.5"/>
+          <circle cx="720" cy="48" r="11" fill="#d07a1d"/>
+          <text x="720" y="52" font-size="11.5" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+          <text x="738" y="52" font-size="12.5" font-weight="700" fill="#8a4f0c">打开主入口</text>
+          <text x="712" y="80" font-size="11" font-weight="700" fill="#1e332c">浏览器访问</text>
+          <rect x="710" y="90" width="136" height="24" rx="4" fill="#ffffff" stroke="#e4c694"/>
+          <text x="778" y="106" font-size="10.5" font-weight="700" text-anchor="middle" fill="#8a4f0c">127.0.0.1:8765/now</text>
+          <text x="712" y="134" font-size="10.5" fill="#6b4a18">自动完成本机回环授权</text>
+
+          <!-- Bottom security strip -->
+          <rect x="24" y="166" width="832" height="36" rx="6" fill="#fcf4e7" stroke="#e4c694"/>
+          <text x="38" y="188" font-size="11" fill="#5e4320"><tspan font-weight="700" fill="#8a4f0c">安全边界：</tspan>127.0.0.1 浏览器自动建立 HttpOnly 会话；脚本写操作需带 Bearer token；严禁把 .env 或 .stockgod-admin-token 提交 Git。</text>
+        </svg>
+      </div>
+      <figcaption>无需配置任何外部大模型 Key，前后端一体构建只需 1 个本地进程即可跑通全部买前决策、SQLite 记账与熔断保护。</figcaption>
+    </figure>
+
     <div class="tv-code-box">
       <div class="tv-code-head">
         <span>前后端一体本地构建与启动（默认 http://127.0.0.1:8765）</span>
@@ -343,6 +953,62 @@ curl -s 'http://127.0.0.1:8765/api/decision/now?symbol=NVDA'
     <span class="tv-section-num">06 / 课程到实战映射</span>
     <h2>六、与 US Stock 课程的对应速查</h2>
     <p class="tv-lead">学完哪条核心纪律，就在 TreadView 对应位置立刻用起来；遇到某个概念拿不准，直接点右侧链接回课重练。</p>
+    <figure class="tv-figure">
+      <div class="tv-figure-head">
+        <strong>图 6 · 第 6 章：US Stock 课程纪律 → TreadView 实战落地映射图</strong>
+        <span class="tv-figure-tag">学用打通 · 5 条铁律直连页面</span>
+      </div>
+      <div class="tv-wireframe-wrap">
+        <svg viewBox="0 0 880 286" role="img" aria-label="US Stock 课程5条核心风控纪律与 TreadView 4个对应实战页面的映射关系示意图">
+          <rect x="8" y="8" width="864" height="270" rx="10" fill="#ffffff" stroke="#b9ccc2" stroke-width="1.5"/>
+
+          <!-- Column titles -->
+          <text x="206" y="34" font-size="12.5" font-weight="700" text-anchor="middle" fill="#175c4c">US Stock 课程核心纪律（学为什么）</text>
+          <text x="674" y="34" font-size="12.5" font-weight="700" text-anchor="middle" fill="#8a4f0c">TreadView 落地页面与按钮（日常怎么用）</text>
+
+          <!-- Row 1 -->
+          <rect x="24" y="48" width="364" height="36" rx="6" fill="#edf4ef" stroke="#5d8c77"/>
+          <text x="38" y="71" font-size="11.5" font-weight="600" fill="#1e332c">1. 单笔最大风险 ≤1% + 滑点缓冲公式</text>
+          <line x1="388" y1="66" x2="484" y2="66" stroke="#175c4c" stroke-width="1.5"/>
+          <polygon points="488,66 480,62 480,70" fill="#175c4c"/>
+          <rect x="492" y="48" width="364" height="36" rx="6" fill="#fff5e6" stroke="#c87e28"/>
+          <text x="506" y="71" font-size="11.5" font-weight="600" fill="#8a4f0c">/settings 保存风控档案 → /now 自动算试探股数</text>
+
+          <!-- Row 2 -->
+          <rect x="24" y="92" width="364" height="36" rx="6" fill="#edf4ef" stroke="#5d8c77"/>
+          <text x="38" y="115" font-size="11.5" font-weight="600" fill="#1e332c">2. 单标的名义仓位上限 20%（防单票重仓）</text>
+          <line x1="388" y1="110" x2="484" y2="110" stroke="#175c4c" stroke-width="1.5"/>
+          <polygon points="488,110 480,106 480,114" fill="#175c4c"/>
+          <rect x="492" y="92" width="364" height="36" rx="6" fill="#e8f1fa" stroke="#7ba9d1"/>
+          <text x="506" y="115" font-size="11.5" font-weight="600" fill="#255c8a">/now 在风险股数与 20% 上限股数中自动取较小值</text>
+
+          <!-- Row 3 -->
+          <rect x="24" y="136" width="364" height="36" rx="6" fill="#fdeceb" stroke="#dfa9a3"/>
+          <text x="38" y="159" font-size="11.5" font-weight="600" fill="#a23125">3. 连亏 3 笔 / 当日回撤 2.5% 强制停手熔断</text>
+          <line x1="388" y1="154" x2="484" y2="154" stroke="#b84032" stroke-width="1.5"/>
+          <polygon points="488,154 480,150 480,158" fill="#b84032"/>
+          <rect x="492" y="136" width="364" height="36" rx="6" fill="#fdeceb" stroke="#dfa9a3"/>
+          <text x="506" y="159" font-size="11.5" font-weight="600" fill="#a23125">/journal 平仓亏损自动喂给熔断 → /now 红牌拦截</text>
+
+          <!-- Row 4 -->
+          <rect x="24" y="180" width="364" height="36" rx="6" fill="#edf4ef" stroke="#5d8c77"/>
+          <text x="38" y="203" font-size="11.5" font-weight="600" fill="#1e332c">4. 买前防冲动自检 + 写清止损与 2R 目标</text>
+          <line x1="388" y1="198" x2="484" y2="198" stroke="#175c4c" stroke-width="1.5"/>
+          <polygon points="488,198 480,194 480,202" fill="#175c4c"/>
+          <rect x="492" y="180" width="364" height="36" rx="6" fill="#fff5e6" stroke="#c87e28"/>
+          <text x="506" y="203" font-size="11.5" font-weight="600" fill="#8a4f0c">/now 勾选防冲动 3 问 + 一键存 SQLite / 带入复盘</text>
+
+          <!-- Row 5 -->
+          <rect x="24" y="224" width="364" height="36" rx="6" fill="#edf4ef" stroke="#5d8c77"/>
+          <text x="38" y="247" font-size="11.5" font-weight="600" fill="#1e332c">5. 仅证据研究（拒绝消息面与事后诸葛亮）</text>
+          <line x1="388" y1="242" x2="484" y2="242" stroke="#175c4c" stroke-width="1.5"/>
+          <polygon points="488,242 480,238 480,246" fill="#175c4c"/>
+          <rect x="492" y="224" width="364" height="36" rx="6" fill="#e4f1ea" stroke="#175c4c"/>
+          <text x="506" y="247" font-size="11.5" font-weight="600" fill="#175c4c">/dashboard 生成仅证据卷宗 + /history 核验归档</text>
+        </svg>
+      </div>
+      <figcaption>每一条在 US Stock 课程里学过的风控原则，都能在 TreadView 中找到精确的落点与硬性检查，避免知行脱节。</figcaption>
+    </figure>
     <div class="tv-table-wrap">
       <table class="tv-table">
         <thead>
@@ -388,6 +1054,12 @@ curl -s 'http://127.0.0.1:8765/api/decision/now?symbol=NVDA'
   <span>TreadView 本地风控驾驶舱使用指南 · 仅用于风险控制与决策留痕，不构成投资建议。</span>
   <span><a href="index.html#path">返回 US Stock 体系路线</a></span>
 </footer>
+<nav class="mobile-tabbar" aria-label="移动端主导航">
+  <a href="index.html#path"><span class="tab-ico">路</span><span>体系路线</span></a>
+  <a href="maps.html"><span class="tab-ico">图</span><span>学习地图</span></a>
+  <a href="library.html"><span class="tab-ico">文</span><span>118篇讲解</span></a>
+  <a href="treadview-guide.html" aria-current="page"><span class="tab-ico">指</span><span>实战指南</span></a>
+</nav>
 
 <script>
 document.querySelectorAll('.tv-copy-btn').forEach(function (btn) {

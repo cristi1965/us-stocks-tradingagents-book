@@ -173,6 +173,7 @@
 
 .tv-step-list {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
   margin: 16px 0;
 }
@@ -182,6 +183,8 @@
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: 18px 22px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .tv-step-head {
@@ -336,6 +339,68 @@
   font-weight: 600;
 }
 
+.tv-figure {
+  margin: 16px 0 20px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.tv-figure-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #f2f6f4;
+  border-bottom: 1px solid var(--line);
+  font-size: 12.5px;
+  color: #253b34;
+}
+
+.tv-figure-head strong {
+  color: var(--green);
+  font-weight: 650;
+}
+
+.tv-figure-tag {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #e4eee8;
+  color: var(--green);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.tv-wireframe-wrap {
+  padding: 16px;
+  background: #fbfcfb;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tv-wireframe-wrap svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  font-family: "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.tv-figure figcaption {
+  padding: 10px 16px;
+  border-top: 1px solid #e6ede9;
+  background: #f7faf8;
+  font-size: 12.5px;
+  color: #485e55;
+  line-height: 1.55;
+}
+
 .tv-pill {
   display: inline-block;
   padding: 2px 8px;
@@ -374,13 +439,74 @@
 
 @media (max-width: 650px) {
   .tv-guide {
-    padding: 24px 18px 64px;
+    padding: 20px 16px 40px;
   }
   .tv-start {
-    padding: 18px;
+    padding: 16px;
+  }
+  .tv-tabs {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 18px -16px 8px;
+    padding: 10px 16px;
+    background: rgba(247, 249, 248, 0.96);
+    backdrop-filter: blur(8px);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    scrollbar-width: none;
+  }
+  .tv-tabs::-webkit-scrollbar {
+    display: none;
   }
   .tv-tabs a {
-    font-size: 13px;
-    padding: 7px 11px;
+    flex: 0 0 auto;
+    font-size: 13.5px;
+    padding: 8px 13px;
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .tv-section {
+    scroll-margin-top: 66px;
+    margin-top: 30px;
+    padding-top: 24px;
+  }
+  .tv-section h2 {
+    font-size: 20px;
+  }
+  .tv-step {
+    padding: 15px 15px;
+  }
+  .tv-step p,
+  .tv-step li {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+  .tv-ui-walk li {
+    font-size: 14.5px;
+    line-height: 1.75;
+  }
+  .tv-checklist label {
+    min-height: 44px;
+    align-items: center;
+    font-size: 15px;
+  }
+  .tv-wireframe-wrap {
+    padding: 12px;
+  }
+  .tv-wireframe-wrap svg {
+    min-width: 600px;
+  }
+  .tv-figure-head::after {
+    content: "可左右滑动查看大图 ↔";
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .tv-code-box pre {
+    font-size: 12.5px;
   }
 }
