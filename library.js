@@ -42,10 +42,23 @@
   async function open(id, focus=true){
     if(!articles[id])return;
     window.LearningTerms.close();
+    setDrawer(false);
     active=id;originalMode=false;viewRequest++;history.replaceState(null,'','#'+encodeURIComponent(id));
     renderList();renderArticle();
     if(focus){$('#article').focus({preventScroll:true});$('#article').scrollIntoView({block:'start'});}
   }
+  function setDrawer(expanded){
+    const nav=$('.library-nav'),btn=$('#libraryToggle'),fab=$('#mobileLibraryButton');
+    if(!nav)return;
+    nav.classList.toggle('expanded',expanded);
+    document.body.classList.toggle('library-open',expanded);
+    if(btn){btn.setAttribute('aria-expanded',String(expanded));btn.textContent=expanded?'收起目录':'展开118篇目录';}
+    if(fab){fab.setAttribute('aria-expanded',String(expanded));}
+  }
+  $('#libraryToggle')?.addEventListener('click',()=>setDrawer(!$('.library-nav').classList.contains('expanded')));
+  $('#mobileLibraryButton')?.addEventListener('click',()=>setDrawer(true));
+  $('#libraryBackdrop')?.addEventListener('click',()=>setDrawer(false));
+  window.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('.library-nav')?.classList.contains('expanded'))setDrawer(false);});
   function renderArticle(){
     window.LearningTerms.close();
     const a=articles[active], meta=catalog.find(r=>r.id===active);
@@ -68,6 +81,16 @@
         if(active===id&&request===viewRequest){originalMode=true;renderArticle();$('#originalView').focus({preventScroll:true});}
       }catch{if(active===id&&request===viewRequest){button.disabled=false;button.textContent='原文加载失败，点击重试';}}
     };
+    const idx=catalog.findIndex(r=>r.id===active);
+    const prev=idx>0?catalog[idx-1]:null, next=idx>=0&&idx<catalog.length-1?catalog[idx+1]:null;
+    if(prev||next){
+      const pager=document.createElement('nav');
+      pager.className='article-pager';
+      pager.setAttribute('aria-label','上下篇切换');
+      pager.innerHTML=(prev?'<button type="button" data-jump="'+esc(prev.id)+'"><small>← 上一篇</small><span>'+esc(articles[prev.id].title)+'</span></button>':'<div></div>')+(next?'<button type="button" class="pager-next" data-jump="'+esc(next.id)+'"><small>下一篇 →</small><span>'+esc(articles[next.id].title)+'</span></button>':'<div></div>');
+      pager.onclick=e=>{const b=e.target.closest('[data-jump]');if(b)open(b.dataset.jump);};
+      $('#article').appendChild(pager);
+    }
   }
   $('#articleSearch').oninput=renderList;
   $('#articleList').onclick=e=>{const b=e.target.closest('[data-article]');if(b)open(b.dataset.article);};
